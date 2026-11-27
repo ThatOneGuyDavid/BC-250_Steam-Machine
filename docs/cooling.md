@@ -6,7 +6,7 @@ Air enters below the rear I/O panel, crosses the lower heatsink, and enters the 
 
 ![Heatsink trough with blower standoffs in two views](drawings/Trough.png)
 
-The trough closes the open side of the lower fin channels and carries the blower beneath them. Three Ø16 mm standoffs have flared roots and blind pockets for M4 inserts. Their insert dimensions are provisional.
+The violet trough is still in development. The current model shows it in one piece. I’ll likely split it into sections to make it easier to print. The trough closes the open side of the lower fin channels and carries the blower beneath them. Three Ø16 mm standoffs have flared roots and blind pockets for M4 inserts. Their insert dimensions are provisional.
 
 ## Modified aluminum heatsink
 
