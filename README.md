@@ -16,7 +16,7 @@ Air enters below the rear I/O panel, passes through the lower heatsink fins into
 
 ## Version 4 · Design in development
 
-For Version 4, I kept the stepped silhouette and widened the case to put the PSU and BC-250 side by side. Each gets its own air path. I used AI-assisted 3D CAD drafting to turn measurements, marked-up screenshots, and lessons from Version 3 into revised parts in FreeCAD. The PSU duct is ready for its first test print. Thermal results for this revision are still ahead.
+For Version 4, I kept the stepped silhouette and widened the case to put the PSU and BC-250 side by side. Each gets its own air path. I used AI-assisted 3D CAD drafting to turn measurements, marked-up screenshots, and lessons from Version 3 into revised parts in FreeCAD. The first PSU duct print showed slight lifting along the perimeter. For the next print I’m trying an 8 mm outer brim with zero gap. The separate main blower mount and removable inlet funnel are at the fit-print stage. Thermal results for this revision are still ahead.
 
 ![Version 4 with translucent shell and side-by-side ducts](docs/version-4.png)
 
@@ -36,7 +36,7 @@ The small blower takes fresh air directly from underneath the case, drives it th
 
 ### BC-250 cooling assembly
 
-Air enters below the rear I/O panel, crosses the lower heatsink, and enters the large blower. The loopback sends it through both upper fin banks before the rear scoop turns it upward. Assembly starts with the butyl seal and blower, followed by the I/O crossbar, heatsink, board, rear hold-down, and loopback.
+Air enters through a removable 30 mm-high mouth below the rear I/O panel. Its full-width ramp feeds the downward-facing fins. The large blower mounts on a separate plate beneath the trough, and the loopback returns air to the upper heatsinks.
 
 [Part drawings and design notes](docs/cooling.md)
 
@@ -47,7 +47,3 @@ The community board model supplied the PCB, backplate, stock bracket, upper heat
 [Part drawings and design notes](docs/board.md)
 
 The viewers support free rotation, roll, cursor-centered zoom, and saved orientation. [Project website](https://thatoneguydavid.github.io/BC-250_Steam-Machine/)
-
-## Future releases
-
-[source/](source/) is reserved for editable CAD. [builds/](builds/) is reserved for printable parts and build files.

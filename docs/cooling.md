@@ -1,12 +1,14 @@
 # BC-250 cooling assembly
 
-Air enters below the rear I/O panel, crosses the lower heatsink, and enters the large blower. The loopback sends it through both upper fin banks before the rear scoop turns it upward. Assembly starts with the butyl seal and blower, followed by the I/O crossbar, heatsink, board, rear hold-down, and loopback.
+Air enters through a removable 30 mm-high mouth below the rear I/O panel. Its full-width ramp feeds the downward-facing fins. The large blower mounts on a separate plate beneath the trough, and the loopback returns air to the upper heatsinks.
 
 ## Heatsink trough with blower standoffs
 
 ![Heatsink trough with blower standoffs in two views](drawings/Trough.png)
 
-The violet trough is still in development. The current model shows it in one piece. I’ll likely split it into sections to make it easier to print. The trough closes the open side of the lower fin channels and carries the blower beneath them. Three Ø16 mm standoffs have flared roots and blind pockets for M4 inserts. Their insert dimensions are provisional.
+The trough keeps both sidewalls, the transverse wall and the PCB hold-down ears. The blower plate carries the full rear projection and three bosses with Ø5.6 × 10 mm blind M4 insert pockets. It prints flat face down with the bosses up. One recessed M3 screw per side clamps the inside flange for bonding. Two more screws enter from above through a second flange between the loopback feet.
+
+![Separate main blower plate with its three mounting bosses](drawings/BlowerMount.png)
 
 ## Modified aluminum heatsink
 
@@ -36,7 +38,7 @@ The large Wathai blower draws through the lower heatsink and turns the air towar
 
 ![Transverse PCB crossbar in two views](drawings/Crossbar.png)
 
-At the I/O end, the PCB mounts to a transverse bar below it. The bar screws into backed wings on the trough and keeps the stock I/O mounting area accessible.
+The removable inlet doubles as the PCB crossbar. Its opening is 141 mm wide and 30 mm high. The floor rises 14.3 mm over 50 mm toward the heatsink. An 8 mm lip overlaps the underside of the trough, with a smooth transition into the ramp. The top notch follows the inside walls, and the shoulders slope down to the mounting ears. Two Ø4.2 × 5.5 mm seats take M3 heat-set inserts for the PCB. The part is oriented on its mouth face for the vertical fit print.
 
 ## Blower-end PCB hold-down
 

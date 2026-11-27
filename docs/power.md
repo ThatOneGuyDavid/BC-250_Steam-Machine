@@ -6,13 +6,13 @@ The small blower takes fresh air directly from underneath the case, drives it th
 
 ![PSU channel with upward exhaust in two views](drawings/Channel.png)
 
-The removable channel carries the PSU, blower and rear inlet. The right case wall closes its open side. Air enters through a Ø40 to Ø30 mm bellmouth and exits through a curved floor into a vertical rear passage. An 8 mm wiring notch opens from the free edge of the front slope. For the test print the PSU mounting wall goes on the bed, with the open side up.
+The removable channel carries the PSU, blower and rear inlet. The right case wall closes its open side. Air enters through a bellmouth matched to the Ø27.6 mm blower intake and exits through a curved floor into a vertical rear passage. An 8 mm wiring notch opens from the free edge of the front slope. For the test print the PSU mounting wall goes on the bed, with the open side up.
 
 ## WINSINN 4020
 
 ![WINSINN 4020 in two views](drawings/Fan.png)
 
-The WINSINN 4020 draws from below and discharges toward the PSU. Its 40 × 40 × 20 mm housing has three full-depth mounting ears. The ear locations follow the product drawing and remain approximate.
+The WINSINN 4020 draws from below and discharges toward the PSU. Its 40 × 40 × 20 mm housing has three full-depth mounting ears. The revised three-hole pattern uses 35 mm pitch and Ø3.3 mm blower bores. The duct has recessed seats for M3 pan-head screws. Physical fit testing is ongoing.
 
 ## S-400-12
 
