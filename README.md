@@ -1,5 +1,15 @@
 # A BC-250 SteamMachine case
 
+## From V3 to V4 with an AI CAD draftsman
+
+I built V3 and used it for thermal testing. For V4, I widened the case so the power supply and BC-250 can sit side by side with separate air paths. I used AI as my CAD draftsman in FreeCAD. When the printed blower mount hit the fan shroud, I measured the protrusions and marked up the problem areas. Those measurements went into the blower model and guided the revised mounting bosses.
+
+**V4 is still in development.** The revised blower mount is awaiting a physical fit check, and V4 thermal testing is still ahead.
+
+[Open the live V3 and V4 comparison](https://thatoneguydavid.github.io/BC-250_Steam-Machine/viewers/comparison.html)
+
+Rotate the main view to turn both assemblies together. Choose Cooling and toggle the heatsink trough assembly to see how the one-piece V3 mount became several parts in V4.
+
 ## Version 3 · Thermal benchmark build
 
 Version 3 is the case I designed in SketchUp, built, and used for the thermal benchmark tests. The large angled mouth below the rear I/O panel draws air through the downward-facing heatsink fins. The fins form the passage, and the printed trough closes its open side.
