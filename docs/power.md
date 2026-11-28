@@ -2,6 +2,18 @@
 
 The small blower takes fresh air directly from underneath the case, drives it through the supply, and sends the warm air upward at the rear. The whole three-sided channel lifts out as a unit.
 
+## Volume study: could the PSU tuck under the trough?
+
+I rotated the S-400-12 onto its mounting back and seated it directly on the 3 mm duct floor. This made the lower duct 57 mm wide. Beside the PSU, a flared intake raised the small blower until its discharge centerline lined up with the top of the supply.
+
+![Section through the small blower showing the low blue duct shelf beneath the purple trough](drawings/PSU-back-down-section.png)
+
+At the front, a 35 mm-high shelf slipped under the trough with 0.93 mm of clearance in CAD. Farther back, the bare PSU touched the trough and overlapped the rear inlet crossbar by 0.07 mm, even with the interfering duct wall cut away in the viewer. There was no room left for the wall or for assembly clearance.
+
+I kept the existing PSU duct. Fitting this arrangement would have meant a taller enclosure and a longer exhaust route around the back of the BC-250.
+
+[Inspect the alternate assembly in 3D](viewers/psu-back-down.html)
+
 ## PSU channel with upward exhaust
 
 ![PSU channel with upward exhaust in two views](drawings/Channel.png)
