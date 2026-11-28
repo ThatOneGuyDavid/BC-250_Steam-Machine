@@ -2,7 +2,9 @@
 
 [![V4’s side-by-side cooling ducts with V3 shown at the same angle in the upper-right inset](docs/comparison-preview.png)](https://thatoneguydavid.github.io/BC-250_Steam-Machine/viewers/comparison.html)
 
-V4 in the main view, V3 in the inset. Drag to rotate both models or select Swap to switch views.
+[![V3 case assembly](docs/version-3.png)](https://thatoneguydavid.github.io/BC-250_Steam-Machine/viewers/version-3.html)
+
+[![V4 case assembly](docs/version-4.png)](https://thatoneguydavid.github.io/BC-250_Steam-Machine/viewers/version-4.html)
 
 ## From V3 to V4 with an AI CAD draftsman
 
