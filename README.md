@@ -6,6 +6,10 @@ I built V3 and used it for thermal testing. For V4, I widened the case so the po
 
 **V4 is still in development.** The revised blower mount is awaiting a physical fit check, and V4 thermal testing is still ahead.
 
+[![V4’s cooling ducts and two exhaust ports in the main view, with V3 at the same angle in the upper-right inset.](docs/comparison-preview.png)](https://thatoneguydavid.github.io/BC-250_Steam-Machine/viewers/comparison.html)
+
+Follow the blue PSU duct to its own exhaust in V4. Swap views to see how the layout changed from V3.
+
 [Open the live V3 and V4 comparison](https://thatoneguydavid.github.io/BC-250_Steam-Machine/viewers/comparison.html)
 
 Rotate the main view to turn both assemblies together. Choose Cooling and toggle the heatsink trough assembly to see how the one-piece V3 mount became several parts in V4.
