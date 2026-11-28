@@ -30,7 +30,7 @@ Air enters below the rear I/O panel, passes through the lower heatsink fins into
 
 ## Version 4 · Design in development
 
-For Version 4, I kept the stepped silhouette and widened the case to put the PSU and BC-250 side by side. Each gets its own air path. I used AI-assisted 3D CAD drafting to turn measurements, marked-up screenshots, and lessons from Version 3 into revised parts in FreeCAD. The first PSU duct print showed slight lifting along the perimeter. For the next print I’m trying an 8 mm outer brim with zero gap. The separate main blower mount and removable inlet funnel are at the fit-print stage. Thermal results for this revision are still ahead.
+V4 keeps the stepped silhouette and puts the PSU beside the BC-250. Each has a separate intake and roof exhaust. The revised blower plate has three round towers and a recessed butyl tape seat. The trough has extended inlet ears and eight blind M3 insert pockets. The revised mount still needs a physical fit check, and the first PSU duct print showed some perimeter lift. Thermal results are available for the V3 build only.
 
 ![Version 4 with translucent shell and side-by-side ducts](docs/version-4.png)
 
@@ -38,26 +38,26 @@ For Version 4, I kept the stepped silhouette and widened the case to put the PSU
 
 ### Enclosure and exterior
 
-The smooth shell is the default. An optional set of ochre, slate, and graphite trim pieces draws on the look of Star Trek: The Next Generation. The rear panel and decorative front faceplate are still in development.
+The review model shows the smooth shell, integral PSU duct retaining ledge and removable rear panel. The shell and rear panel measure 235.75 × 345 × 104.23 mm together. Rear interfaces remain in development.
 
 [Part drawings and design notes](docs/enclosure.md)
 
 ### Power supply duct assembly
 
-The small blower takes fresh air directly from underneath the case, drives it through the supply, and sends the warm air upward at the rear. The whole three-sided channel lifts out as a unit.
+The small blower takes fresh air from beneath the case and drives it through the upright PSU. A clip-in outlet and separate stepped lip ring carry the exhaust through the roof.
 
 [Part drawings and design notes](docs/power.md)
 
 ### BC-250 cooling assembly
 
-Air enters through a removable 30 mm-high mouth below the rear I/O panel. Its full-width ramp feeds the downward-facing fins. The large blower mounts on a separate plate beneath the trough, and the loopback returns air to the upper heatsinks.
+Air enters through a removable mouth beneath the rear panel. The purple trough guides it through the lower fins to the Wathai blower. A separate round-tower plate mounts the blower, and the return duct and support bridge direct air back through the upper heatsinks.
 
 [Part drawings and design notes](docs/cooling.md)
 
 ### BC-250 board and rear I/O
 
-The community board model supplied the PCB, backplate, stock bracket, upper heatsinks, and board power connector. I measured the rear connectors with the panel removed so the exhaust scoop could sit closer to the hardware.
+The community STEP supplies the PCB, backplate, upper heatsinks and board power connector. V4 omits the stock aluminum I/O bracket. The separate case rear panel remains in place. I measured the rear connector housings to shape the roof scoop around them.
 
 [Part drawings and design notes](docs/board.md)
 
-The viewers support free rotation, roll, cursor-centered zoom, and saved orientation. [Project website](https://thatoneguydavid.github.io/BC-250_Steam-Machine/)
+In the comparison viewer, drag to rotate both versions, Shift-drag to pan and scroll to zoom. Swap keeps your viewing angle. Your browser remembers visibility, camera settings and the selected versions after refresh. [Project website](https://thatoneguydavid.github.io/BC-250_Steam-Machine/)

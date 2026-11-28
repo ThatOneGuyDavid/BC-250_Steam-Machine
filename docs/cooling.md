@@ -2,13 +2,17 @@
 
 Air enters through a removable 30 mm-high mouth below the rear I/O panel. Its full-width ramp feeds the downward-facing fins. The large blower mounts on a separate plate beneath the trough, and the loopback returns air to the upper heatsinks.
 
-## Heatsink trough with blower standoffs
+## Heatsink trough
 
-![Heatsink trough with blower standoffs in two views](drawings/Trough.png)
+![Heatsink trough in two views](drawings/Trough.png)
 
-The trough keeps both sidewalls, the transverse wall and the PCB hold-down ears. The blower plate carries the full rear projection and three bosses with Ø5.6 × 10 mm blind M4 insert pockets. It prints flat face down with the bosses up. One recessed M3 screw per side clamps the inside flange for bonding. Two more screws enter from above through a second flange between the loopback feet.
+The purple trough carries the lower fins. Its two inlet ears extend 84 mm along the sidewalls and have R8 ends. Eight blind Ø4.2 × 6 mm pockets receive M3 heat-set inserts. Four open at the inlet crossbar, two underneath the inlet ears and two above the blower-end hold-down.
 
-![Separate main blower plate with its three mounting bosses](drawings/BlowerMount.png)
+## Main blower mounting plate
+
+![Main blower mounting plate in two views](drawings/BlowerMount.png)
+
+The separate 6 mm plate carries three round towers with flared bases. Two towers are Ø12 mm and the third is Ø9 mm. Four recessed M3 screws clamp the plate to the trough for bonding. The blower-facing side has a 360° seat for butyl tape around the Ø76.8 mm intake. The seat is 5 mm wide and 3 mm deep. The smallest modeled tower-to-shroud gap is 0.662 mm. A physical fit check is pending.
 
 ## Modified aluminum heatsink
 
@@ -32,7 +36,7 @@ The modified 300 × 140 × 20 mm aluminum heatsink sits fins down. A cut from 12
 
 Label side of the Wathai blower used in the build.
 
-The large Wathai blower draws through the lower heatsink and turns the air toward the loopback. The measured inlet is Ø76.8 mm and the clear outlet is 57 × 29 mm. The housing meets the edge of the PCB.
+The large Wathai blower draws through the lower heatsink and turns the air toward the loopback. The measured inlet is Ø76.8 mm and the clear outlet is 57 × 29 mm. The measured model includes six Ø4.5 mm holes and four full-thickness shroud protrusions. Those features exposed the interference in the earlier printed mount.
 
 ## Transverse PCB crossbar
 
@@ -50,16 +54,36 @@ At the blower end, a stepped bar bears on the clear PCB lip. Two slots give 3 mm
 
 ![Top-entry hold-down screws in two views](drawings/RetainerScrews.png)
 
-Two modeled M3 × 12 screws enter the slotted hold-down from above. They are tightened after seating the PCB and before adding the loopback.
+Two M3 × 12 screws enter the slotted hold-down from above. They are tightened after seating the PCB and before adding the loopback.
 
 ## Blower return to upper heatsink
 
 ![Blower return to upper heatsink in two views](drawings/Loopback.png)
 
-The return turns the blower discharge back over the board. Its staggered hood overlaps both upper fin entrances by about 4 mm. A stepped seat takes the butyl seal, and two gusseted feet accept screws from above.
+The loopback turns the blower discharge into both upper fin banks. Its staggered hood overlaps each fin entrance by about 4 mm, and the inlet has a stepped butyl seal seat.
+
+## Loopback support bridge
+
+![Loopback support bridge in two views](drawings/LoopbackBridge.png)
+
+The legs form a removable bridge under the duct. Two underside M3 screws fasten the bridge to blind insert seats in the duct rib. The split gives the bridge a flat print face. The return duct assembly checkbox controls both pieces.
 
 ## Clip-in BC-250 exhaust scoop
 
 ![Clip-in BC-250 exhaust scoop in two views](drawings/BoardOutlet.png)
 
 The clip-in scoop collects air leaving the upper heatsinks and turns it up through the roof. Its front is open, with tight local relief over Ethernet and both USB stacks. Minimum modeled clearance at those housings is about 1 mm.
+
+## BC-250 outlet base collar
+
+![BC-250 outlet base collar in two views](drawings/BoardLipRing.png)
+
+The yellow-green lip ring fits over the scoop flange. Its 2 mm step seats at the missing rear rail. The scoop and ring finish flush 5 mm above the roof, with 0.2 mm nominal slip clearance per side. Both pieces share the BC-250 exhaust port visibility control.
+
+## Blower plate clamping screws
+
+![Blower plate clamping screws in two views](drawings/BlowerFlangeScrews.png)
+
+Four recessed M3 × 6 screws pull the blower plate against the trough seats during bonding. The drawings show the hardware separately. In the viewers the screw holes and counterbores are visible with the installed screws omitted.
+
+[Open the live V4 assembly](https://thatoneguydavid.github.io/BC-250_Steam-Machine/viewers/version-4.html) · [Compare V3 and V4](https://thatoneguydavid.github.io/BC-250_Steam-Machine/viewers/comparison.html)

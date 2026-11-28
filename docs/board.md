@@ -1,6 +1,6 @@
 # BC-250 board and rear I/O
 
-The community board model supplied the PCB, backplate, stock bracket, upper heatsinks, and board power connector. I measured the rear connectors with the panel removed so the exhaust scoop could sit closer to the hardware.
+The community STEP supplies the PCB, backplate, upper heatsinks and board power connector. V4 omits the stock aluminum I/O bracket. The separate case rear panel remains in place. I measured the rear connector housings to shape the roof scoop around them. The BC-250 checkbox shows or hides the complete board and its connectors together.
 
 Board geometry credit: [awesome-bc250 community STEP](https://github.com/kalpakprod/awesome-bc250/blob/main/assets/stl/bc-250-body.step).
 
@@ -14,19 +14,13 @@ The community STEP supplies the 310 × 144 × 1.6 mm PCB reference. The undersid
 
 ![Aluminum backplate in two views](drawings/Backplate.png)
 
-The underside aluminum backplate provides the placement datum for the added lower heatsink. Their rear edges line up, keeping access to the I/O bracket holes.
+The underside aluminum backplate provides the placement datum for the added lower heatsink. Their rear edges line up, leaving the PCB mounting holes accessible.
 
 ## Aluminum upper heatsinks
 
 ![Aluminum upper heatsinks in two views](drawings/UpperSinks.png)
 
 The two upper aluminum fin banks have staggered entrances. The loopback follows that step and delivers air to both banks. Their discharge faces the rear roof scoop.
-
-## Aluminum I/O bracket
-
-![Aluminum I/O bracket in two views](drawings/IoBracket.png)
-
-The stock aluminum I/O bracket locates the board at the connector end. The revised model includes provisional openings around the measured rear connectors. The lower heatsink ends short of the bracket mounting holes.
 
 ## Nylon power connector
 
@@ -69,3 +63,5 @@ The RJ45 housing is flush with the PCB edge. It measures 15.6 mm wide, 13.5 mm t
 ![LED/button stack in two views](drawings/ButtonStack.png)
 
 The 8.4 × 22.5 × 9 mm stack sits flush with the board edge. Both Ø4.8 mm buttons project 4 mm past it. Their centers sit 6.4 and 18.4 mm above the PCB.
+
+[Open the live V4 assembly](https://thatoneguydavid.github.io/BC-250_Steam-Machine/viewers/version-4.html) · [Compare V3 and V4](https://thatoneguydavid.github.io/BC-250_Steam-Machine/viewers/comparison.html)
