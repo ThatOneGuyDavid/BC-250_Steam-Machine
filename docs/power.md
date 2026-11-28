@@ -1,6 +1,6 @@
 # Power supply duct assembly
 
-The small blower takes fresh air directly from underneath the case, drives it through the supply, and sends the warm air upward at the rear. The upright supply, duct and blower lift out together. The V4 model includes the case retaining ledge, the underside blower intake and the flush rear DE-14 inlet. The combined blower and inlet coupon is awaiting physical fit confirmation.
+The small blower takes fresh air directly from underneath the case, drives it through the supply, and sends the warm air upward at the rear. The upright supply, duct and blower lift out together. The V4 model includes the case retaining ledge, the underside blower intake and the flush rear DE-14 inlet.
 
 ## Alternate layout study — PSU beneath the trough
 
@@ -18,13 +18,13 @@ The current V4 assembly uses the upright PSU layout.
 
 ![PSU channel with upward exhaust in two views](drawings/Channel.png)
 
-The removable channel carries the PSU, blower and rear inlet. The right case wall closes its open side. Air enters through a bellmouth matched to the Ø27.6 mm blower intake and exits through a curved floor into a vertical rear passage. An 8 mm wiring notch opens from the free edge of the front slope. For the test print the PSU mounting wall goes on the bed, with the open side up.
+The removable channel carries the PSU, blower and rear inlet. The right case wall closes its open side. Air enters through a bellmouth matched to the Ø27.6 mm blower intake and exits through a curved floor into a vertical rear passage. An 8 mm wiring notch opens from the free edge of the front slope. The print orientation places the PSU mounting wall on the bed with the open side up.
 
 ## WINSINN 4020
 
 ![WINSINN 4020 in two views](drawings/Fan.png)
 
-The WINSINN 4020 draws from below and discharges toward the PSU. Its 40 × 40 × 20 mm housing has three full-depth mounting ears. The revised three-hole pattern uses 35 mm pitch and Ø3.3 mm blower bores. Three raised duct towers leave a 2 mm gap to the blower flanges. The Ø6.4 × 1.6 mm underside counterbores receive the pan heads. Physical fit testing is ongoing.
+The WINSINN 4020 draws from below and discharges toward the PSU. Its 40 × 40 × 20 mm housing has three full-depth mounting ears. The revised three-hole pattern uses 35 mm pitch and Ø3.3 mm blower bores. Three raised duct towers leave a 2 mm gap to the blower flanges. The Ø6.4 × 1.6 mm underside counterbores receive the pan heads.
 
 ## S-400-12
 
@@ -60,6 +60,6 @@ The separate gold collar fits over the clip-in outlet. Its 3 mm band and 2 mm re
 
 ![Exterior PSU duct screws in two views](drawings/Screws.png)
 
-Four screws enter through the case floor into the duct’s M3 inserts. Screw length and installed seating still need a physical check.
+Four screws enter through the case floor into the duct’s M3 inserts.
 
 [Open the live V4 assembly](https://thatoneguydavid.github.io/BC-250_Steam-Machine/viewers/version-4.html) · [Compare V3 and V4](https://thatoneguydavid.github.io/BC-250_Steam-Machine/viewers/comparison.html)

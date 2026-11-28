@@ -12,7 +12,7 @@ The purple trough carries the lower fins. Its two inlet ears extend 84 mm along 
 
 ![Main blower mounting plate in two views](drawings/BlowerMount.png)
 
-The separate 6 mm plate carries three round towers with flared bases. Two towers are Ø12 mm and the third is Ø9 mm. Four recessed M3 screws clamp the plate to the trough for bonding. The blower-facing side has a 360° seat for butyl tape around the Ø76.8 mm intake. The seat is 5 mm wide and 3 mm deep. The smallest modeled tower-to-shroud gap is 0.662 mm. A physical fit check is pending.
+The separate 6 mm plate carries three round towers with flared bases. Two towers are Ø12 mm and the third is Ø9 mm. Four recessed M3 screws clamp the plate to the trough for bonding. The blower-facing side has a 360° seat for butyl tape around the Ø76.8 mm intake. The seat is 5 mm wide and 3 mm deep. The smallest modeled tower-to-shroud gap is 0.662 mm.
 
 ## Modified aluminum heatsink
 
@@ -42,7 +42,7 @@ The large Wathai blower draws through the lower heatsink and turns the air towar
 
 ![Transverse PCB crossbar in two views](drawings/Crossbar.png)
 
-The removable inlet doubles as the PCB crossbar. Its opening is 141 mm wide and 30 mm high. The floor rises 14.3 mm over 50 mm toward the heatsink. An 8 mm lip overlaps the underside of the trough, with a smooth transition into the ramp. The top notch follows the inside walls, and the shoulders slope down to the mounting ears. Two Ø4.2 × 5.5 mm seats take M3 heat-set inserts for the PCB. The part is oriented on its mouth face for the vertical fit print.
+The removable inlet doubles as the PCB crossbar. Its opening is 141 mm wide and 30 mm high. The floor rises 14.3 mm over 50 mm toward the heatsink. An 8 mm lip overlaps the underside of the trough, with a smooth transition into the ramp. The top notch follows the inside walls, and the shoulders slope down to the mounting ears. Two Ø4.2 × 5.5 mm seats take M3 heat-set inserts for the PCB. The print orientation places the mouth face on the bed.
 
 ## Blower-end PCB hold-down
 

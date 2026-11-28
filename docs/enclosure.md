@@ -1,6 +1,6 @@
 # Enclosure and exterior
 
-The V4 viewer shows the smooth shell and removable rear interface panel. The current case sits on its base without modeled feet. An optional set of ochre, slate, and graphite trim pieces draws on the look of Star Trek: The Next Generation. The rear panel and decorative front faceplate are still in development.
+The V4 viewer shows the smooth shell and removable rear interface panel. The current case sits on its base without modeled feet. An optional set of ochre, slate, and graphite trim pieces draws on the look of Star Trek: The Next Generation.
 
 ## One-piece stepped shell
 
@@ -12,7 +12,7 @@ The original stepped sides carry over into a case widened by 28 mm for two side-
 
 ![Rear interface panel in two views](drawings/Panel.png)
 
-The removable panel locates the rear interfaces and clears the flush power inlet. The straight exhaust wall leaves 6.4 mm behind it for the next panel revision.
+The removable panel locates the rear interfaces and clears the flush power inlet. The straight exhaust wall leaves 6.4 mm behind it.
 
 ## Ochre sweep
 
