@@ -1,12 +1,12 @@
 # A BC-250 SteamMachine case
 
-## From V3 to V4 with an AI CAD draftsman
-
-V3 is the thermal benchmark build, designed in SketchUp. V4 is in development in FreeCAD with AI-assisted CAD drafting. Its wider case places the power supply beside the BC-250, each with its own intake and roof exhaust.
-
 [![V4’s side-by-side cooling ducts with V3 shown at the same angle in the upper-right inset](docs/comparison-preview.png)](https://thatoneguydavid.github.io/BC-250_Steam-Machine/viewers/comparison.html)
 
 V4 in the main view, V3 in the inset. Drag to rotate both models or select Swap to switch views.
+
+## From V3 to V4 with an AI CAD draftsman
+
+V3 is the thermal benchmark build, designed in SketchUp. V4 is in development in FreeCAD with AI-assisted CAD drafting. Its wider case places the power supply beside the BC-250, each with its own intake and roof exhaust.
 
 [Open the live V3 and V4 comparison](https://thatoneguydavid.github.io/BC-250_Steam-Machine/viewers/comparison.html)
 
