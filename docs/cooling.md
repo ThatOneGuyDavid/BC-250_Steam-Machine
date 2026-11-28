@@ -36,7 +36,7 @@ The modified 300 × 140 × 20 mm aluminum heatsink sits fins down. A cut from 12
 
 Label side of the Wathai blower used in the build.
 
-The large Wathai blower draws through the lower heatsink and turns the air toward the loopback. The measured inlet is Ø76.8 mm and the clear outlet is 57 × 29 mm. The measured model includes six Ø4.5 mm holes and four full-thickness shroud protrusions. Those features exposed the interference in the earlier printed mount.
+The large Wathai blower draws through the lower heatsink and turns the air toward the loopback. The measured inlet is Ø76.8 mm and the clear outlet is 57 × 29 mm. The measured model includes six Ø4.5 mm holes and four full-thickness shroud protrusions.
 
 ## Transverse PCB crossbar
 

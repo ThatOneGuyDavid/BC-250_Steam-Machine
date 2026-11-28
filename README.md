@@ -2,7 +2,7 @@
 
 ## From V3 to V4 with an AI CAD draftsman
 
-I built V3 and used it for thermal testing. For V4, I widened the case so the power supply and BC-250 can sit side by side with separate air paths. I used AI as my CAD draftsman in FreeCAD. When the printed blower mount hit the fan shroud, I measured the protrusions and marked up the problem areas. Those measurements went into the blower model and guided the revised mounting bosses.
+V3 is the thermal benchmark build. V4 was drafted in FreeCAD with AI assistance and places the PSU and BC-250 side by side, each with its own cooling path.
 
 **V4 is still in development.** The revised blower mount is awaiting a physical fit check, and V4 thermal testing is still ahead.
 
@@ -16,7 +16,7 @@ Rotate the main view to turn both assemblies together. Choose Cooling and toggle
 
 ## Version 3 · Thermal benchmark build
 
-Version 3 is the case I designed in SketchUp, built, and used for the thermal benchmark tests. The large angled mouth below the rear I/O panel draws air through the downward-facing heatsink fins. The fins form the passage, and the printed trough closes its open side.
+The V3 case was designed in SketchUp and used for thermal benchmark tests. The large angled mouth below the rear I/O panel draws air through the downward-facing heatsink fins. The fins form the passage, and the printed trough closes its open side.
 
 ![Original Version 3 case](docs/version-3.png)
 
@@ -30,7 +30,7 @@ Air enters below the rear I/O panel, passes through the lower heatsink fins into
 
 ## Version 4 · Design in development
 
-V4 keeps the stepped silhouette and puts the PSU beside the BC-250. Each has a separate intake and roof exhaust. The revised blower plate has three round towers and a recessed butyl tape seat. The trough has extended inlet ears and eight blind M3 insert pockets. The revised mount still needs a physical fit check, and the first PSU duct print showed some perimeter lift. Thermal results are available for the V3 build only.
+The V4 blower plate has three round mounting towers and a 5 mm-wide recessed seat for butyl tape. The heatsink trough has 84 mm inlet ears and eight blind M3 heat-set insert pockets.
 
 ![Version 4 with translucent shell and side-by-side ducts](docs/version-4.png)
 
@@ -56,7 +56,7 @@ Air enters through a removable mouth beneath the rear panel. The purple trough g
 
 ### BC-250 board and rear I/O
 
-The community STEP supplies the PCB, backplate, upper heatsinks and board power connector. V4 omits the stock aluminum I/O bracket. The separate case rear panel remains in place. I measured the rear connector housings to shape the roof scoop around them.
+The community STEP supplies the PCB, backplate, upper heatsinks and board power connector. V4 omits the stock aluminum I/O bracket. The separate case rear panel remains in place. The roof scoop clears the measured rear connector housings.
 
 [Part drawings and design notes](docs/board.md)
 

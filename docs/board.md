@@ -1,6 +1,6 @@
 # BC-250 board and rear I/O
 
-The community STEP supplies the PCB, backplate, upper heatsinks and board power connector. V4 omits the stock aluminum I/O bracket. The separate case rear panel remains in place. I measured the rear connector housings to shape the roof scoop around them. The BC-250 checkbox shows or hides the complete board and its connectors together.
+The community STEP supplies the PCB, backplate, upper heatsinks and board power connector. V4 omits the stock aluminum I/O bracket. The separate case rear panel remains in place. The roof scoop clears the measured rear connector housings. The BC-250 checkbox shows or hides the complete board and its connectors together.
 
 Board geometry credit: [awesome-bc250 community STEP](https://github.com/kalpakprod/awesome-bc250/blob/main/assets/stl/bc-250-body.step).
 
