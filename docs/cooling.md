@@ -42,7 +42,7 @@ The large Wathai blower draws through the lower heatsink and turns the air towar
 
 ![Transverse PCB crossbar in two views](drawings/Crossbar.png)
 
-The removable inlet doubles as the PCB crossbar. Its opening is 141 mm wide and 30 mm high. The floor rises 14.3 mm over 50 mm toward the heatsink. An 8 mm lip overlaps the underside of the trough, with a smooth transition into the ramp. The top notch follows the inside walls, and the shoulders slope down to the mounting ears. Two Ø4.2 × 5.5 mm seats take M3 heat-set inserts for the PCB. The print orientation places the mouth face on the bed.
+The removable inlet doubles as the PCB crossbar. Its opening is 141 mm wide and 30 mm high. The floor rises 14.3 mm over 50 mm toward the heatsink. An 8 mm lip overlaps the underside of the trough, with a smooth transition into the ramp. Both ramp ears have wider, rounded connections to the inlet mouth. The top notch follows the inside walls, and the shoulders slope down to the mounting ears. Two Ø4.2 × 5.5 mm seats take M3 heat-set inserts for the PCB. The print orientation places the mouth face on the bed.
 
 ## Blower-end PCB hold-down
 
@@ -72,7 +72,7 @@ The legs form a removable bridge under the duct. Two underside M3 screws fasten 
 
 ![Clip-in BC-250 exhaust scoop in two views](drawings/BoardOutlet.png)
 
-The clip-in scoop collects air leaving the upper heatsinks and turns it up through the roof. Its front is open, with tight local relief over Ethernet and both USB stacks. Minimum modeled clearance at those housings is about 1 mm.
+The clip-in scoop collects air leaving the upper heatsinks and turns it up through the roof. Its front is open, with tight local relief over Ethernet and both USB stacks. Minimum modeled clearance at those housings is about 1 mm. Print the scoop on its rear rail with local support beneath the long bridge.
 
 ## BC-250 outlet base collar
 

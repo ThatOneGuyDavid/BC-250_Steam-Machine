@@ -12,7 +12,7 @@ V3 is the thermal benchmark build, designed in SketchUp. V4 is in development in
 
 [Open the live V3 and V4 comparison](https://thatoneguydavid.github.io/BC-250_Steam-Machine/viewers/comparison.html)
 
-[V3 assembly](https://thatoneguydavid.github.io/BC-250_Steam-Machine/viewers/version-3.html) · [V4 assembly](https://thatoneguydavid.github.io/BC-250_Steam-Machine/viewers/version-4.html) · [V3 airflow cutaway](https://thatoneguydavid.github.io/BC-250_Steam-Machine/drawings/BC-250-airflow-cutaway.png)
+[V3 assembly](https://thatoneguydavid.github.io/BC-250_Steam-Machine/viewers/version-3.html) · [V4 assembly](https://thatoneguydavid.github.io/BC-250_Steam-Machine/viewers/version-4.html) · [Download the V4 assembly (GLB)](https://thatoneguydavid.github.io/BC-250_Steam-Machine/viewers/BC-250-wide-case.glb) · [V3 airflow cutaway](https://thatoneguydavid.github.io/BC-250_Steam-Machine/drawings/BC-250-airflow-cutaway.png)
 
 ## Assembly guides
 

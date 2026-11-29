@@ -30,7 +30,7 @@ The WINSINN 4020 draws from below and discharges toward the PSU. Its 40 × 40 ×
 
 ![S-400-12 in two views](drawings/PSU.png)
 
-The S-400-12 housing measures a nominal 245 × 53 × 30 mm. The side mount has two 4.8 mm slots for M4 hardware. The blower outlet sits 1.5 mm from the supply.
+The S-400-12 housing measures a nominal 245 × 53 × 30 mm. The side mount has two 4.8 mm slots for M4 hardware. The PSU and its two M4 duct mounting holes moved 10 mm toward the DE-14 inlet. Along the duct, the PSU now clears the blower outlet by 11.5 mm and the nearest inlet terminal by 11.5 mm.
 
 ## Bottom heat-set inserts · M3 × 5 mm
 
