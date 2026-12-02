@@ -22,6 +22,26 @@ Air enters below the rear I/O panel, passes through the lower heatsink fins into
 
 ## V4 component changelog
 
+### December 2, 2026 · Power duct print and assembly
+
+The V4 power duct printed well, and everything fit perfectly during assembly. The S-400-12 power supply, WINSINN blower and DE-14 AC inlet are all installed in the printed duct.
+
+![The open side shows how the power supply sits between the AC inlet and the blower.](docs/photos/psu-duct-open-side.jpg)
+
+The open side shows how the power supply sits between the AC inlet and the blower.
+
+![End view of the DE-14 AC inlet seated in the printed opening.](docs/photos/psu-duct-ac-inlet.jpg)
+
+End view of the DE-14 AC inlet seated in the printed opening.
+
+![The underside shows the mounting hardware and the circular intake beneath the blower.](docs/photos/psu-duct-underside.jpg)
+
+The underside shows the mounting hardware and the circular intake beneath the blower.
+
+![The outer wall runs the length of the supply and turns up at the exhaust end.](docs/photos/psu-duct-outer-wall.jpg)
+
+The outer wall runs the length of the supply and turns up at the exhaust end.
+
 ### December 1, 2026 · First-print review
 
 The updated viewers show the revisions from this review. Fit checks on the revised prints are pending.
