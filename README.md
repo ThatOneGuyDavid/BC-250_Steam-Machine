@@ -12,7 +12,25 @@ V3 is the thermal benchmark build, designed in SketchUp. V4 is in development in
 
 [Open the live V3 and V4 comparison](https://thatoneguydavid.github.io/BC-250_Steam-Machine/viewers/comparison.html)
 
-[V3 assembly](https://thatoneguydavid.github.io/BC-250_Steam-Machine/viewers/version-3.html) · [V4 assembly](https://thatoneguydavid.github.io/BC-250_Steam-Machine/viewers/version-4.html) · [Download the V4 assembly (GLB)](https://thatoneguydavid.github.io/BC-250_Steam-Machine/viewers/BC-250-wide-case.glb) · [V3 airflow cutaway](https://thatoneguydavid.github.io/BC-250_Steam-Machine/drawings/BC-250-airflow-cutaway.png)
+[V3 assembly](https://thatoneguydavid.github.io/BC-250_Steam-Machine/viewers/version-3.html) · [V4 assembly](https://thatoneguydavid.github.io/BC-250_Steam-Machine/viewers/version-4.html) · [Download the V4 assembly (GLB)](https://thatoneguydavid.github.io/BC-250_Steam-Machine/viewers/BC-250-wide-case.glb)
+
+## V3 airflow
+
+[![V3 cutaway showing the rear intake, lower fin channels, blower, return duct and upper heatsink.](docs/drawings/BC-250-airflow-cutaway.png)](docs/drawings/BC-250-airflow-cutaway.png)
+
+Air enters below the rear I/O panel, passes through the lower heatsink fins into the blower, then turns back through the upper heatsink toward the rear. Arrow colors indicate relative warming along the path.
+
+## V4 component changelog
+
+### December 1, 2026 · First-print review
+
+The updated viewers show the revisions from this review. Fit checks on the revised prints are pending.
+
+- **Trough and main blower mount.** Splitting the assembly into three pieces kept support use low on the first print. The permanent joints now use M3 screws with plain shaft holes under the heads and thread-cutting pilots in the receiving parts.
+- **Inlet mouth.** The upper lip was a press fit against the modified heatsink. I pulled it back 1 mm for a slip fit, removed the lower face screw on each side, and gave the slotted ears full-width recessed seats to clear the uneven supported surface. The PCB standoffs are now 1.5 mm tall for solder-pad clearance.
+- **Return duct.** The longer outlet rises over the coin-cell holder. A measurement from the board set its outside floor 15 mm below the heatsink top, giving a 13.4 mm inside opening. The outside corners blend into the blower flange and heatsink hood, and the bend flows into the widening duct.
+- **Return duct support bridge.** Three M3 screws now clamp the bridge directly to the duct rib. The rib follows the curved underside across its full width to close the gap at the leg mount.
+- **Parts awaiting their first print.** TBD.
 
 ## Assembly guides
 
