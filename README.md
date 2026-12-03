@@ -20,4 +20,4 @@ V3 is the thermal benchmark build, designed in SketchUp. V4 is in development in
 
 Air enters below the rear I/O panel, passes through the lower heatsink fins into the blower, then turns back through the upper heatsink toward the rear. Arrow colors indicate relative warming along the path.
 
-[Build updates](docs/updates.md)
+[Build updates](docs/updates.md) · [Print status](docs/print-status.md)
