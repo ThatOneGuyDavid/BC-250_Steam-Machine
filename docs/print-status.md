@@ -1,14 +1,14 @@
 # Print status
 
-As of December 3, 2026. [Build updates](updates.md)
+As of December 4, 2026. [Build updates](updates.md)
 
 ## Power duct
 
 | Print | Status | Fit and print notes |
 | --- | --- | --- |
 | Power duct body | Printed and assembled | The S-400-12 power supply, WINSINN blower and DE-14 inlet fit the printed duct. |
-| PSU exhaust port | Print result pending | Included on the exhaust test plate. |
-| PSU exhaust collar | Print result pending | Included on the same plate as the port. |
+| PSU exhaust port | Printed and assembled | Black outlet with a separate base ring. |
+| PSU exhaust collar | Printed and assembled | Black ring fitted to the PSU outlet. |
 
 ## BC-250 cooling
 
@@ -20,8 +20,8 @@ As of December 3, 2026. [Build updates](updates.md)
 | Blower-end hold-down | Printed and assembled | The clamp beside the loopback printed well. |
 | Inlet mouth | Printed | The first mouth printed successfully. The revised upper lip still needs its 1 mm clearance checked. |
 | Main blower mount | Printed and fit checked | The Wathai blower fits the revised mount without interference. |
-| BC-250 exhaust scoop | Reprinted with supports | The supported span printed successfully. |
-| BC-250 exhaust collar | Print result pending | Included on the exhaust test plate. |
+| BC-250 exhaust scoop | Printed and assembled | Black scoop. The supported span printed successfully. |
+| BC-250 exhaust collar | Printed and assembled | Black ring fitted to the BC-250 scoop. |
 
 ## December 1, 2026 · First-print review
 
