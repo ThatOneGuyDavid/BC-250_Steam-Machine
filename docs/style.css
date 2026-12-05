@@ -3,4 +3,4 @@
 
 .print-status table{border-collapse:collapse}.print-status th,.print-status td{text-align:left;vertical-align:top;padding:.55em .7em;border-bottom:1px solid #ccd5cc}
 
-.case-viewer{display:block;width:100%;height:clamp(420px,72svh,760px);border:0;border-radius:6px;background:#20272c}
+.case-launch{display:block;position:relative;border-radius:6px;overflow:hidden;background:#20272c}.case-launch img{display:block;width:100%;height:auto}.case-launch span{position:absolute;bottom:12px;left:12px;padding:6px 12px;border-radius:4px;background:#183e37;color:white}.case-launch:hover span,.case-launch:focus-visible span{text-decoration:underline}
