@@ -18,7 +18,7 @@ As of December 4, 2026. [Build updates](updates.md)
 | Loopback support bridge | Printed and attached | The underside photo shows the bridge secured with three screws. |
 | Heatsink trough | Reprinted and assembled | The updated trough printed well and now carries the board. |
 | Blower-end hold-down | Printed and assembled | The clamp beside the loopback printed well. |
-| Inlet mouth | Printed | The first mouth printed successfully. The revised upper lip still needs its 1 mm clearance checked. |
+| Inlet mouth | Printed and assembled | Mounted on the heatsink trough as part of the BC-250 cooling assembly. |
 | Main blower mount | Printed and fit checked | The Wathai blower fits the revised mount without interference. |
 | BC-250 exhaust scoop | Printed and assembled | Black scoop. The supported span printed successfully. |
 | BC-250 exhaust collar | Printed and assembled | Black ring fitted to the BC-250 scoop. |
