@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>V4 case assembly</title>
+<style>
+:root { color-scheme: dark; --viewport: #20272c; --panel: #171d21; --text: #e6edf0; --accent: #8bd5ca; accent-color: var(--accent) }
+* { box-sizing: border-box } body { margin: 0; height: 100dvh; display: flex; flex-direction: column; background: var(--viewport); color: var(--text); font: 16px system-ui,sans-serif }
+header,footer { background: var(--panel); padding: .8rem 1.2rem; display: flex; align-items: center; flex-wrap: wrap; gap: .8rem }
+h1 { font-size: 1.15rem; margin: 0 auto 0 0 } button { font: inherit; border: 1px solid #64747d; border-radius: .4rem; padding: .4rem .85rem; background: #2e3940; color: var(--text); cursor: pointer } #open { background: var(--accent); border-color: var(--accent); color: #112523 }
+main { flex: 1; position: relative; min-height: 0 } canvas { width: 100%; height: 100%; display: block } footer { font-size: .85rem; justify-content: space-between }
+main { display: flex }
+aside { width: min(17rem, 38vw); overflow: auto; background: var(--panel); padding: .75rem; border-right: 1px solid #435058; font-size: .9rem }
+aside h2 { margin: 0 0 .6rem; font-size: 1rem }
+#tree, #tree ul { list-style: none; margin: 0; padding: 0 }
+#tree ul { padding-inline-start: 1rem }
+#tree summary { display: grid; grid-template-columns: 1rem minmax(0, 1fr); cursor: pointer; align-items: baseline }
+#tree summary::-webkit-details-marker { display: none }
+#tree summary::before { content: ""; width: 0; height: 0; align-self: start; margin: .4em 0 0 .15rem; border-block: .3em solid transparent; border-inline-start: .4em solid currentColor }
+#tree details[open] > summary::before { transform: rotate(90deg) }
+#tree li > label { margin-inline-start: 1rem }
+#tree label { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: .35rem; align-items: start; cursor: pointer; overflow-wrap: anywhere; line-height: 1.4 }
+#tree input { margin: .25em 0 0 }
+canvas { flex: 1; min-width: 0 }
+header { border-bottom: 1px solid #435058 }
+footer { border-top: 1px solid #435058; color: #bac7ce }
+#motion output { display: inline-block; min-width: 6ch; font-variant-numeric: tabular-nums }
+button:enabled:hover { filter: brightness(1.13) }
+button:disabled { color: #96a4ac; cursor: default }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px }
+</style>
+<header><h1>V4 case assembly</h1><input type="file" id="file" accept=".stl,.ply,.glb,.3mf" hidden><button id="open" hidden>Open model</button><button id="fit" disabled>Fit view</button><button id="toggle-tree" type="button" aria-controls="tree-panel" aria-expanded="true">Hide tree</button><button id="case-opacity" type="button" hidden aria-pressed="false">Opaque case</button><section id="motion" hidden><button id="play-motion" type="button">Play</button> <label><span id="motion-name"></span> <input id="motion-time" type="range" min="0" step="any" value="0"> <output id="motion-value" for="motion-time"></output></label></section></header>
+<main><aside id="tree-panel" aria-label="View tree"><h2>View tree</h2><span id="empty-tree">Open a model to see its parts.</span><ul id="tree"></ul></aside><canvas aria-label="3D model preview"></canvas></main>
+<footer><span id="status" role="status">Drop an STL, PLY, GLB or 3MF file here.</span><span>Drag to orbit · Scroll to zoom at cursor · Right-drag to pan</span></footer>
+<script defer src="case-viewer.js"></script>
+</html>

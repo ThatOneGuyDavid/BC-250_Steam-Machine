@@ -2,3 +2,5 @@
 .assembly-images{display:grid;gap:8px}.assembly-images img{display:block;width:100%}
 
 .print-status table{border-collapse:collapse}.print-status th,.print-status td{text-align:left;vertical-align:top;padding:.55em .7em;border-bottom:1px solid #ccd5cc}
+
+.case-viewer{display:block;width:100%;height:clamp(420px,72svh,760px);border:0;border-radius:6px;background:#20272c}
