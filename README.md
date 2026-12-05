@@ -1,5 +1,7 @@
 # A BC-250 SteamMachine case
 
+[![Open the As printed viewer: walnut V4 case with black exhaust ports](docs/as-printed-preview.webp)](https://thatoneguydavid.github.io/BC-250_Steam-Machine/viewers/as-printed.html)
+
 [![V4’s side-by-side cooling ducts with V3 shown at the same angle in the upper-right inset](docs/comparison-preview.png)](https://thatoneguydavid.github.io/BC-250_Steam-Machine/viewers/comparison.html)
 
 [![V3 case assembly](docs/version-3.png)](https://thatoneguydavid.github.io/BC-250_Steam-Machine/viewers/version-3.html)
